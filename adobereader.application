@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xrml="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <assemblyIdentity name="adobereader.app" version="2026.3.2258.21" publicKeyToken="2738bb4e756319c0" language="neutral" processorArchitecture="amd64" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <description asmv2:publisher="adobereader" asmv2:product="2026.003.2258.21" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <deployment install="true">
+    <subscription>
+      <update>
+        <expiration maximumAge="0" unit="days" />
+      </update>
+    </subscription>
+    <deploymentProvider codebase="https://grows-thickness-peripherals-item.trycloudflare.com/adobe/adobereader.application" />
+  </deployment>
+  <compatibleFrameworks xmlns="urn:schemas-microsoft-com:clickonce.v2">
+    <framework targetVersion="4.8" profile="Client" supportedRuntime="4.0.30319" />
+    <framework targetVersion="4.8" profile="Full" supportedRuntime="4.0.30319" />
+  </compatibleFrameworks>
+  <dependency>
+    <dependentAssembly dependencyType="install" codebase="adobereader.exe.manifest" size="7670">
+      <assemblyIdentity name="adobereader.exe" version="2026.3.2258.21" publicKeyToken="2738bb4e756319c0" language="neutral" processorArchitecture="amd64" type="win32" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>07VxDGe2bCEv2w1SQzRBWISkE+2JvoTvNBuVD2hcY7o=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+<publisherIdentity name="CN=expero\expero1" issuerKeyHash="907fe456162ba66cabf34a6700593d3b4d693b36" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>ta2kFvuFQXJx/S1WX+L6ezMclz8icVsZtVFp0aj13Zg=</DigestValue></Reference></SignedInfo><SignatureValue>Fy0m+YDmKMwgZuxKfLF8y+mXpynvb7jjy50mQ0A16dE4Bw0TVcvSfXSXHmRalInvJiX3GVqu+0oIKn8KX5SHi0y3ZQwUeIiVFYGXJwIN598ZavFlhDsJH+QY7y19ErnA1eXJpAeC22Ygm9GXuQVFw650dgCBnkZnuHaNZXAAUIQ=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>2AB321iA5Xzzav63RBv1HZxzSVRE5GcjuB03QkRRN3K6gvwGyfUBDI8s5/bX3sgwBkGQ7tXGafjGtL9TOh6QBCLnZi4lwI6g+G6eezP5TAeT4ttleKQYAUUY5rEBM6OevQA2MIqgah3e4K9Bf49LtxdGmL7Sp0GXPTbL8M0YtOU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="98ddf5a8d16951b5195b71223f971c337bfae25f562dfd71724185fb16a4adb5" Description="" Url=""><as:assemblyIdentity name="adobereader.app" version="2026.3.2258.21" publicKeyToken="2738bb4e756319c0" language="neutral" processorArchitecture="amd64" xmlns="urn:schemas-microsoft-com:asm.v1" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=expero\expero1</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>Lv3U0Ni/+dHG+/K/cAj2iT/gHb4PZiQhAlQ5XmCVLF4=</DigestValue></Reference></SignedInfo><SignatureValue>LSzoufTFZf3YFcqFJRM40cDq0/whzPVMnKa6M4T348heLpmeEZu9izyXLYRLYRthfGE7I1qtpFHyAvezLMMWpXx7wqXIL7Pn8FqGpwiJG6LdKMUfR7I14NeXhKKAOOWYIyu8L54rMe902hf8Tp6Xo2RlDaEkM7yWKa/elU064tY=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>2AB321iA5Xzzav63RBv1HZxzSVRE5GcjuB03QkRRN3K6gvwGyfUBDI8s5/bX3sgwBkGQ7tXGafjGtL9TOh6QBCLnZi4lwI6g+G6eezP5TAeT4ttleKQYAUUY5rEBM6OevQA2MIqgah3e4K9Bf49LtxdGmL7Sp0GXPTbL8M0YtOU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB6jCCAVOgAwIBAgIQNO37y7j0W61DM/K65B4xDDANBgkqhkiG9w0BAQsFADAnMSUwIwYDVQQDHhwAZQB4AHAAZQByAG8AXABlAHgAcABlAHIAbwAxMB4XDTI2MTIxOTA5MDE1NloXDTM5MDEwMjAwMDAwMFowJzElMCMGA1UEAx4cAGUAeABwAGUAcgBvAFwAZQB4AHAAZQByAG8AMTCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA2AB321iA5Xzzav63RBv1HZxzSVRE5GcjuB03QkRRN3K6gvwGyfUBDI8s5/bX3sgwBkGQ7tXGafjGtL9TOh6QBCLnZi4lwI6g+G6eezP5TAeT4ttleKQYAUUY5rEBM6OevQA2MIqgah3e4K9Bf49LtxdGmL7Sp0GXPTbL8M0YtOUCAwEAAaMXMBUwEwYDVR0lBAwwCgYIKwYBBQUHAwMwDQYJKoZIhvcNAQELBQADgYEAMq4diHr4bHrVUyflYyewBpXH07nYv4sImsmXPncj4cRAi/8oqRI7M0M6tmoVNkmpZq5LGUhmO6JZVrBr4wujBjuE+isC6OUTYfaA2YkJ9GPltJrn6tYN+tQwnkm4c30pqsEIl7zgu5SpK1WPpJyPRfLLWfDsO2vez9p7kINN6MI=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
